@@ -1,0 +1,9 @@
+exclude_dirs:
+  - venv
+
+tests:
+  - B105
+  - B303
+  - B506
+  - B602
+  - B608
